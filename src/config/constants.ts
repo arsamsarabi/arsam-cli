@@ -18,7 +18,7 @@ export const APP_CONFIG = {
   name: 'Arsam',
   title: "Arsam's résumé",
   version: readPackageVersion(),
-  lastUpdated: 'Mar 2026',
+  lastUpdated: 'Dec 2026',
   welcomeMessage: 'Hello 👋 — thanks for stopping by.',
   animationSpeed: 6.5,
   animationDelay: 500,
