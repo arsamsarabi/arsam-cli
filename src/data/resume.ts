@@ -22,10 +22,26 @@ function stack(...lines: readonly string[]): string {
 export const resume: ResumeType = {
   About: [
     paragraph(
-      "Hi 👋 I'm Arsam — a senior frontend engineer with 10+ years of experience shipping products people actually enjoy using.",
+      "Hi 👋 I'm Arsam — a staff software engineer with 10+ years of experience shipping products people actually enjoy using.",
       'I care about clean architecture, thoughtful UX, and teams that communicate well. I have led squads, owned roadmaps, and stayed hands-on in the codebase — usually at the same time.',
       'Recent work spans biotech imaging software, e-commerce platforms, and regulated health-tech. I am comfortable in ambiguity, good under release pressure, and happiest when the work has a clear purpose.',
-      'I am building toward Staff-level scope: technical direction, standards that scale beyond one person, and helping teams deliver reliably without burning out.'
+      'Outside work I build self-hostable apps and small tools — the Projects section has the ones I am shipping now.'
+    ),
+  ],
+
+  Projects: [
+    stack(
+      '📅 Homa — https://homa.day',
+      'Self-hostable calendar: two-way CalDAV, Google and Microsoft sync, Jalali dates, English and Farsi.',
+      '',
+      '🔖 Linkdean — https://linkdean.app',
+      'Self-hostable bookmarks with folders, search, sharing and encrypted vaults.',
+      '',
+      '🍞 Tanoor — https://tanoor.app',
+      'Early-stage self-hostable recipe book. Accounts and a personal library exist; the UI is still rough.',
+      '',
+      '📜 Ashare Mandegar — https://ashare-mandegar.arsam.app',
+      'اشعار ماندگار — a Persian poetry site for reading lasting verses.'
     ),
   ],
 
